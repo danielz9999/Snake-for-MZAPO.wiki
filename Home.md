@@ -1,3 +1,6 @@
+Snake for the MZ_APO board, made in collaboration by Daniel Žampach and Petr Stanke for the APO course at the CTU during the 2022 summer semester.
+
+
 **Link to other pages in the project:**
 
 [Aplication architecture](https://gitlab.fel.cvut.cz/stankpe4/mz_apo_zampach_stanke/-/wikis/aplication-architecture)
